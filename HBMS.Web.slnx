@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="HBMS.Application/HBMS.Application.csproj" />
+  <Project Path="HBMS.Domain/HBMS.Domain.csproj" />
+  <Project Path="HBMS.Infrastructure/HBMS.Infrastructure.csproj" />
   <Project Path="HBMS.Web/HBMS.Web.csproj" />
 </Solution>
